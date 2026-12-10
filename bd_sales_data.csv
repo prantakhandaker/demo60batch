@@ -1,0 +1,769 @@
+Date,Division,Product,Category,Units_Sold,Revenue_BDT,Profit_BDT
+2024-01-01,Dhaka,Rice,Grocery,1033,61551,14264
+2024-01-01,Chattogram,Rice,Grocery,649,39560,5066
+2024-01-01,Khulna,Rice,Grocery,892,55573,5763
+2024-01-01,Rajshahi,Rice,Grocery,697,40721,5416
+2024-01-01,Sylhet,Rice,Grocery,771,41834,7435
+2024-01-01,Barisal,Rice,Grocery,823,45617,5707
+2024-01-01,Rangpur,Rice,Grocery,801,44666,8133
+2024-01-01,Mymensingh,Rice,Grocery,693,42822,8245
+2024-01-01,Dhaka,Tea,Grocery,420,63349,13262
+2024-01-01,Chattogram,Tea,Grocery,417,65513,7703
+2024-01-01,Khulna,Tea,Grocery,417,68343,8335
+2024-01-01,Rajshahi,Tea,Grocery,421,63132,16646
+2024-01-01,Sylhet,Tea,Grocery,791,111407,17391
+2024-01-01,Barisal,Tea,Grocery,600,95371,12710
+2024-01-01,Rangpur,Tea,Grocery,489,73978,8576
+2024-01-01,Mymensingh,Tea,Grocery,395,54559,8120
+2024-01-01,Dhaka,Mobile Phone,Electronics,141,1781432,268227
+2024-01-01,Chattogram,Mobile Phone,Electronics,103,1244307,304102
+2024-01-01,Khulna,Mobile Phone,Electronics,91,1125397,113658
+2024-01-01,Rajshahi,Mobile Phone,Electronics,106,1328460,307168
+2024-01-01,Sylhet,Mobile Phone,Electronics,89,1051488,268506
+2024-01-01,Barisal,Mobile Phone,Electronics,81,1025442,114275
+2024-01-01,Rangpur,Mobile Phone,Electronics,86,970275,224452
+2024-01-01,Mymensingh,Mobile Phone,Electronics,110,1339573,247819
+2024-01-01,Dhaka,Laptop,Electronics,50,2661296,630570
+2024-01-01,Chattogram,Laptop,Electronics,35,1957549,369748
+2024-01-01,Khulna,Laptop,Electronics,20,1145204,119760
+2024-01-01,Rajshahi,Laptop,Electronics,24,1388804,266015
+2024-01-01,Sylhet,Laptop,Electronics,29,1623479,282272
+2024-01-01,Barisal,Laptop,Electronics,27,1540220,175363
+2024-01-01,Rangpur,Laptop,Electronics,27,1447744,387047
+2024-01-01,Mymensingh,Laptop,Electronics,31,1803735,463312
+2024-01-01,Dhaka,Textile,Textile,210,172311,44914
+2024-01-01,Chattogram,Textile,Textile,262,211439,55248
+2024-01-01,Khulna,Textile,Textile,206,162100,22860
+2024-01-01,Rajshahi,Textile,Textile,337,265664,67726
+2024-01-01,Sylhet,Textile,Textile,225,177888,31154
+2024-01-01,Barisal,Textile,Textile,214,168724,27125
+2024-01-01,Rangpur,Textile,Textile,220,179555,34722
+2024-01-01,Mymensingh,Textile,Textile,199,170375,46839
+2024-01-01,Dhaka,Jute Bag,Textile,134,33455,5060
+2024-01-01,Chattogram,Jute Bag,Textile,177,43292,8246
+2024-01-01,Khulna,Jute Bag,Textile,239,60650,7646
+2024-01-01,Rajshahi,Jute Bag,Textile,182,45483,6529
+2024-01-01,Sylhet,Jute Bag,Textile,198,51361,7333
+2024-01-01,Barisal,Jute Bag,Textile,158,42233,9030
+2024-01-01,Rangpur,Jute Bag,Textile,187,51870,6029
+2024-01-01,Mymensingh,Jute Bag,Textile,164,42892,5729
+2024-01-01,Dhaka,Leather Shoes,Leather,151,220798,49008
+2024-01-01,Chattogram,Leather Shoes,Leather,162,238558,33581
+2024-01-01,Khulna,Leather Shoes,Leather,109,167371,37552
+2024-01-01,Rajshahi,Leather Shoes,Leather,134,199382,24873
+2024-01-01,Sylhet,Leather Shoes,Leather,113,166770,44435
+2024-01-01,Barisal,Leather Shoes,Leather,119,183463,40141
+2024-01-01,Rangpur,Leather Shoes,Leather,128,204548,39955
+2024-01-01,Mymensingh,Leather Shoes,Leather,120,178147,46585
+2024-01-01,Dhaka,Pharmaceuticals,Pharma,386,120326,19375
+2024-01-01,Chattogram,Pharmaceuticals,Pharma,433,124267,32493
+2024-01-01,Khulna,Pharmaceuticals,Pharma,386,117805,25394
+2024-01-01,Rajshahi,Pharmaceuticals,Pharma,385,120393,12238
+2024-01-01,Sylhet,Pharmaceuticals,Pharma,388,112242,11326
+2024-01-01,Barisal,Pharmaceuticals,Pharma,382,107627,24166
+2024-01-01,Rangpur,Pharmaceuticals,Pharma,321,99461,22696
+2024-01-01,Mymensingh,Pharmaceuticals,Pharma,341,96517,22620
+2024-02-01,Dhaka,Rice,Grocery,1087,66566,14536
+2024-02-01,Chattogram,Rice,Grocery,671,40553,6739
+2024-02-01,Khulna,Rice,Grocery,669,38502,10593
+2024-02-01,Rajshahi,Rice,Grocery,829,49144,10497
+2024-02-01,Sylhet,Rice,Grocery,751,48334,9852
+2024-02-01,Barisal,Rice,Grocery,623,37315,8583
+2024-02-01,Rangpur,Rice,Grocery,784,48174,12972
+2024-02-01,Mymensingh,Rice,Grocery,738,45919,12581
+2024-02-01,Dhaka,Tea,Grocery,404,56010,14181
+2024-02-01,Chattogram,Tea,Grocery,399,58314,11675
+2024-02-01,Khulna,Tea,Grocery,459,70176,14218
+2024-02-01,Rajshahi,Tea,Grocery,462,66497,18500
+2024-02-01,Sylhet,Tea,Grocery,725,102535,26446
+2024-02-01,Barisal,Tea,Grocery,497,78524,17781
+2024-02-01,Rangpur,Tea,Grocery,375,53612,13171
+2024-02-01,Mymensingh,Tea,Grocery,466,70798,18717
+2024-02-01,Dhaka,Mobile Phone,Electronics,159,2275550,554535
+2024-02-01,Chattogram,Mobile Phone,Electronics,139,1750416,425775
+2024-02-01,Khulna,Mobile Phone,Electronics,96,1195716,200407
+2024-02-01,Rajshahi,Mobile Phone,Electronics,101,1160130,123518
+2024-02-01,Sylhet,Mobile Phone,Electronics,127,1381714,209436
+2024-02-01,Barisal,Mobile Phone,Electronics,95,1144571,122151
+2024-02-01,Rangpur,Mobile Phone,Electronics,94,1189416,146144
+2024-02-01,Mymensingh,Mobile Phone,Electronics,118,1425101,197872
+2024-02-01,Dhaka,Laptop,Electronics,43,2390596,261298
+2024-02-01,Chattogram,Laptop,Electronics,38,2282636,490167
+2024-02-01,Khulna,Laptop,Electronics,22,1221280,296934
+2024-02-01,Rajshahi,Laptop,Electronics,28,1411476,161080
+2024-02-01,Sylhet,Laptop,Electronics,31,1778805,308821
+2024-02-01,Barisal,Laptop,Electronics,28,1515525,219817
+2024-02-01,Rangpur,Laptop,Electronics,36,2020093,442068
+2024-02-01,Mymensingh,Laptop,Electronics,31,1845777,387815
+2024-02-01,Dhaka,Textile,Textile,183,142855,23438
+2024-02-01,Chattogram,Textile,Textile,218,190723,22430
+2024-02-01,Khulna,Textile,Textile,137,103986,13640
+2024-02-01,Rajshahi,Textile,Textile,222,166054,35012
+2024-02-01,Sylhet,Textile,Textile,213,171513,28716
+2024-02-01,Barisal,Textile,Textile,226,202025,51348
+2024-02-01,Rangpur,Textile,Textile,198,162059,18264
+2024-02-01,Mymensingh,Textile,Textile,219,175733,36102
+2024-02-01,Dhaka,Jute Bag,Textile,177,45714,7765
+2024-02-01,Chattogram,Jute Bag,Textile,162,44775,8874
+2024-02-01,Khulna,Jute Bag,Textile,240,61764,16862
+2024-02-01,Rajshahi,Jute Bag,Textile,164,41425,6520
+2024-02-01,Sylhet,Jute Bag,Textile,162,42220,5120
+2024-02-01,Barisal,Jute Bag,Textile,194,52022,13418
+2024-02-01,Rangpur,Jute Bag,Textile,192,49511,7464
+2024-02-01,Mymensingh,Jute Bag,Textile,186,44848,10998
+2024-02-01,Dhaka,Leather Shoes,Leather,149,224811,37535
+2024-02-01,Chattogram,Leather Shoes,Leather,149,236484,63268
+2024-02-01,Khulna,Leather Shoes,Leather,121,191471,45025
+2024-02-01,Rajshahi,Leather Shoes,Leather,118,179315,47062
+2024-02-01,Sylhet,Leather Shoes,Leather,144,216226,34079
+2024-02-01,Barisal,Leather Shoes,Leather,121,189249,19294
+2024-02-01,Rangpur,Leather Shoes,Leather,129,192240,52118
+2024-02-01,Mymensingh,Leather Shoes,Leather,153,241723,43684
+2024-02-01,Dhaka,Pharmaceuticals,Pharma,329,92707,20493
+2024-02-01,Chattogram,Pharmaceuticals,Pharma,409,126792,30700
+2024-02-01,Khulna,Pharmaceuticals,Pharma,374,107166,11826
+2024-02-01,Rajshahi,Pharmaceuticals,Pharma,280,91435,23753
+2024-02-01,Sylhet,Pharmaceuticals,Pharma,337,99475,12507
+2024-02-01,Barisal,Pharmaceuticals,Pharma,402,128788,15223
+2024-02-01,Rangpur,Pharmaceuticals,Pharma,386,112864,12764
+2024-02-01,Mymensingh,Pharmaceuticals,Pharma,400,125235,14357
+2024-03-01,Dhaka,Rice,Grocery,805,44900,11059
+2024-03-01,Chattogram,Rice,Grocery,690,44215,5086
+2024-03-01,Khulna,Rice,Grocery,777,50059,8828
+2024-03-01,Rajshahi,Rice,Grocery,722,43310,7984
+2024-03-01,Sylhet,Rice,Grocery,779,44806,10497
+2024-03-01,Barisal,Rice,Grocery,794,47851,8013
+2024-03-01,Rangpur,Rice,Grocery,974,57267,8031
+2024-03-01,Mymensingh,Rice,Grocery,756,47590,13264
+2024-03-01,Dhaka,Tea,Grocery,455,65612,18008
+2024-03-01,Chattogram,Tea,Grocery,572,87542,19717
+2024-03-01,Khulna,Tea,Grocery,566,81642,16751
+2024-03-01,Rajshahi,Tea,Grocery,444,69851,14782
+2024-03-01,Sylhet,Tea,Grocery,647,94141,17271
+2024-03-01,Barisal,Tea,Grocery,505,68894,7853
+2024-03-01,Rangpur,Tea,Grocery,468,76785,11956
+2024-03-01,Mymensingh,Tea,Grocery,480,75493,9759
+2024-03-01,Dhaka,Mobile Phone,Electronics,126,1650458,442143
+2024-03-01,Chattogram,Mobile Phone,Electronics,118,1396018,343280
+2024-03-01,Khulna,Mobile Phone,Electronics,79,1012173,277927
+2024-03-01,Rajshahi,Mobile Phone,Electronics,103,1253225,231050
+2024-03-01,Sylhet,Mobile Phone,Electronics,80,931229,102572
+2024-03-01,Barisal,Mobile Phone,Electronics,103,1254685,351248
+2024-03-01,Rangpur,Mobile Phone,Electronics,100,1202818,286773
+2024-03-01,Mymensingh,Mobile Phone,Electronics,96,1059890,130630
+2024-03-01,Dhaka,Laptop,Electronics,48,2707905,382236
+2024-03-01,Chattogram,Laptop,Electronics,33,1954879,321517
+2024-03-01,Khulna,Laptop,Electronics,31,1641191,317825
+2024-03-01,Rajshahi,Laptop,Electronics,30,1777979,450526
+2024-03-01,Sylhet,Laptop,Electronics,37,2213605,570662
+2024-03-01,Barisal,Laptop,Electronics,26,1410759,148384
+2024-03-01,Rangpur,Laptop,Electronics,32,1880439,426360
+2024-03-01,Mymensingh,Laptop,Electronics,28,1513642,155326
+2024-03-01,Dhaka,Textile,Textile,253,184601,31493
+2024-03-01,Chattogram,Textile,Textile,248,197040,32055
+2024-03-01,Khulna,Textile,Textile,265,212785,36466
+2024-03-01,Rajshahi,Textile,Textile,326,265112,71822
+2024-03-01,Sylhet,Textile,Textile,179,142802,26081
+2024-03-01,Barisal,Textile,Textile,224,182811,29098
+2024-03-01,Rangpur,Textile,Textile,189,156262,17760
+2024-03-01,Mymensingh,Textile,Textile,195,159803,25923
+2024-03-01,Dhaka,Jute Bag,Textile,173,45315,9976
+2024-03-01,Chattogram,Jute Bag,Textile,165,40268,4323
+2024-03-01,Khulna,Jute Bag,Textile,229,54980,7249
+2024-03-01,Rajshahi,Jute Bag,Textile,144,35655,5903
+2024-03-01,Sylhet,Jute Bag,Textile,216,54095,5792
+2024-03-01,Barisal,Jute Bag,Textile,185,49035,5625
+2024-03-01,Rangpur,Jute Bag,Textile,172,42524,10423
+2024-03-01,Mymensingh,Jute Bag,Textile,159,40901,5631
+2024-03-01,Dhaka,Leather Shoes,Leather,145,192466,40665
+2024-03-01,Chattogram,Leather Shoes,Leather,150,200338,46988
+2024-03-01,Khulna,Leather Shoes,Leather,133,202604,38920
+2024-03-01,Rajshahi,Leather Shoes,Leather,110,165655,29906
+2024-03-01,Sylhet,Leather Shoes,Leather,100,151525,22495
+2024-03-01,Barisal,Leather Shoes,Leather,122,182562,28840
+2024-03-01,Rangpur,Leather Shoes,Leather,115,163171,19834
+2024-03-01,Mymensingh,Leather Shoes,Leather,128,200741,44612
+2024-03-01,Dhaka,Pharmaceuticals,Pharma,374,120502,13935
+2024-03-01,Chattogram,Pharmaceuticals,Pharma,481,151619,35506
+2024-03-01,Khulna,Pharmaceuticals,Pharma,328,97463,14724
+2024-03-01,Rajshahi,Pharmaceuticals,Pharma,437,122515,24838
+2024-03-01,Sylhet,Pharmaceuticals,Pharma,312,96234,11386
+2024-03-01,Barisal,Pharmaceuticals,Pharma,354,102875,13262
+2024-03-01,Rangpur,Pharmaceuticals,Pharma,348,99889,13106
+2024-03-01,Mymensingh,Pharmaceuticals,Pharma,262,81290,22503
+2024-04-01,Dhaka,Rice,Grocery,1183,67759,18600
+2024-04-01,Chattogram,Rice,Grocery,964,58631,8584
+2024-04-01,Khulna,Rice,Grocery,993,56667,15146
+2024-04-01,Rajshahi,Rice,Grocery,1167,75690,11383
+2024-04-01,Sylhet,Rice,Grocery,862,53195,8418
+2024-04-01,Barisal,Rice,Grocery,968,50120,7198
+2024-04-01,Rangpur,Rice,Grocery,1160,66452,10097
+2024-04-01,Mymensingh,Rice,Grocery,809,49189,9178
+2024-04-01,Dhaka,Tea,Grocery,518,77884,12507
+2024-04-01,Chattogram,Tea,Grocery,521,81120,18063
+2024-04-01,Khulna,Tea,Grocery,598,96165,17779
+2024-04-01,Rajshahi,Tea,Grocery,443,63019,16845
+2024-04-01,Sylhet,Tea,Grocery,940,136741,36769
+2024-04-01,Barisal,Tea,Grocery,595,96301,24222
+2024-04-01,Rangpur,Tea,Grocery,585,85942,11713
+2024-04-01,Mymensingh,Tea,Grocery,541,79855,19694
+2024-04-01,Dhaka,Mobile Phone,Electronics,194,2569576,422925
+2024-04-01,Chattogram,Mobile Phone,Electronics,145,1822442,450121
+2024-04-01,Khulna,Mobile Phone,Electronics,94,1071143,196321
+2024-04-01,Rajshahi,Mobile Phone,Electronics,140,1609142,306524
+2024-04-01,Sylhet,Mobile Phone,Electronics,129,1531041,258899
+2024-04-01,Barisal,Mobile Phone,Electronics,138,1663917,353354
+2024-04-01,Rangpur,Mobile Phone,Electronics,102,1293997,161838
+2024-04-01,Mymensingh,Mobile Phone,Electronics,132,1682788,329865
+2024-04-01,Dhaka,Laptop,Electronics,61,3396639,432397
+2024-04-01,Chattogram,Laptop,Electronics,32,1688103,394864
+2024-04-01,Khulna,Laptop,Electronics,37,1986398,471258
+2024-04-01,Rajshahi,Laptop,Electronics,35,2004804,496843
+2024-04-01,Sylhet,Laptop,Electronics,36,1883102,458560
+2024-04-01,Barisal,Laptop,Electronics,35,1871807,430525
+2024-04-01,Rangpur,Laptop,Electronics,41,2407848,541550
+2024-04-01,Mymensingh,Laptop,Electronics,30,1673179,271431
+2024-04-01,Dhaka,Textile,Textile,221,190025,34805
+2024-04-01,Chattogram,Textile,Textile,287,259948,54605
+2024-04-01,Khulna,Textile,Textile,284,235444,53068
+2024-04-01,Rajshahi,Textile,Textile,375,306631,39082
+2024-04-01,Sylhet,Textile,Textile,344,293712,51794
+2024-04-01,Barisal,Textile,Textile,287,230749,61518
+2024-04-01,Rangpur,Textile,Textile,247,196357,54444
+2024-04-01,Mymensingh,Textile,Textile,366,300470,51626
+2024-04-01,Dhaka,Jute Bag,Textile,214,52358,12802
+2024-04-01,Chattogram,Jute Bag,Textile,241,53258,14143
+2024-04-01,Khulna,Jute Bag,Textile,258,60323,14040
+2024-04-01,Rajshahi,Jute Bag,Textile,179,44166,8013
+2024-04-01,Sylhet,Jute Bag,Textile,212,52277,9917
+2024-04-01,Barisal,Jute Bag,Textile,239,59280,9794
+2024-04-01,Rangpur,Jute Bag,Textile,267,70509,7217
+2024-04-01,Mymensingh,Jute Bag,Textile,192,49240,13442
+2024-04-01,Dhaka,Leather Shoes,Leather,181,256478,29588
+2024-04-01,Chattogram,Leather Shoes,Leather,203,306909,63582
+2024-04-01,Khulna,Leather Shoes,Leather,156,233717,32202
+2024-04-01,Rajshahi,Leather Shoes,Leather,154,232790,31269
+2024-04-01,Sylhet,Leather Shoes,Leather,155,226182,45614
+2024-04-01,Barisal,Leather Shoes,Leather,182,236699,42448
+2024-04-01,Rangpur,Leather Shoes,Leather,179,240664,30791
+2024-04-01,Mymensingh,Leather Shoes,Leather,161,238423,64445
+2024-04-01,Dhaka,Pharmaceuticals,Pharma,389,112161,24217
+2024-04-01,Chattogram,Pharmaceuticals,Pharma,448,133932,17157
+2024-04-01,Khulna,Pharmaceuticals,Pharma,521,166237,17434
+2024-04-01,Rajshahi,Pharmaceuticals,Pharma,429,124013,27399
+2024-04-01,Sylhet,Pharmaceuticals,Pharma,439,134922,29344
+2024-04-01,Barisal,Pharmaceuticals,Pharma,449,133156,19143
+2024-04-01,Rangpur,Pharmaceuticals,Pharma,508,155785,38858
+2024-04-01,Mymensingh,Pharmaceuticals,Pharma,561,159825,21879
+2024-05-01,Dhaka,Rice,Grocery,1044,61670,6311
+2024-05-01,Chattogram,Rice,Grocery,599,39111,10195
+2024-05-01,Khulna,Rice,Grocery,702,44329,6502
+2024-05-01,Rajshahi,Rice,Grocery,868,47514,7044
+2024-05-01,Sylhet,Rice,Grocery,634,41377,8249
+2024-05-01,Barisal,Rice,Grocery,592,34552,9353
+2024-05-01,Rangpur,Rice,Grocery,841,51467,13192
+2024-05-01,Mymensingh,Rice,Grocery,837,50142,12233
+2024-05-01,Dhaka,Tea,Grocery,430,64316,9542
+2024-05-01,Chattogram,Tea,Grocery,566,87753,12848
+2024-05-01,Khulna,Tea,Grocery,459,68216,18908
+2024-05-01,Rajshahi,Tea,Grocery,380,57287,8536
+2024-05-01,Sylhet,Tea,Grocery,736,104999,15679
+2024-05-01,Barisal,Tea,Grocery,558,86703,21619
+2024-05-01,Rangpur,Tea,Grocery,463,72862,15162
+2024-05-01,Mymensingh,Tea,Grocery,395,60761,16077
+2024-05-01,Dhaka,Mobile Phone,Electronics,116,1302941,251995
+2024-05-01,Chattogram,Mobile Phone,Electronics,114,1381581,288152
+2024-05-01,Khulna,Mobile Phone,Electronics,92,1026352,155969
+2024-05-01,Rajshahi,Mobile Phone,Electronics,116,1330489,204205
+2024-05-01,Sylhet,Mobile Phone,Electronics,88,1194989,262253
+2024-05-01,Barisal,Mobile Phone,Electronics,101,1222849,169596
+2024-05-01,Rangpur,Mobile Phone,Electronics,93,1122808,212599
+2024-05-01,Mymensingh,Mobile Phone,Electronics,79,994789,237519
+2024-05-01,Dhaka,Laptop,Electronics,47,2813875,630061
+2024-05-01,Chattogram,Laptop,Electronics,24,1293574,320079
+2024-05-01,Khulna,Laptop,Electronics,32,1845584,274966
+2024-05-01,Rajshahi,Laptop,Electronics,23,1337366,155782
+2024-05-01,Sylhet,Laptop,Electronics,29,1644498,219250
+2024-05-01,Barisal,Laptop,Electronics,33,1825854,423233
+2024-05-01,Rangpur,Laptop,Electronics,32,1855108,416675
+2024-05-01,Mymensingh,Laptop,Electronics,28,1588736,298835
+2024-05-01,Dhaka,Textile,Textile,236,190760,25276
+2024-05-01,Chattogram,Textile,Textile,247,198922,21107
+2024-05-01,Khulna,Textile,Textile,195,164214,43745
+2024-05-01,Rajshahi,Textile,Textile,332,264532,66667
+2024-05-01,Sylhet,Textile,Textile,250,194839,20781
+2024-05-01,Barisal,Textile,Textile,187,153347,18662
+2024-05-01,Rangpur,Textile,Textile,230,179595,28946
+2024-05-01,Mymensingh,Textile,Textile,217,174771,27395
+2024-05-01,Dhaka,Jute Bag,Textile,205,51753,8144
+2024-05-01,Chattogram,Jute Bag,Textile,193,48932,10317
+2024-05-01,Khulna,Jute Bag,Textile,247,65039,17497
+2024-05-01,Rajshahi,Jute Bag,Textile,200,48291,8322
+2024-05-01,Sylhet,Jute Bag,Textile,223,54738,14082
+2024-05-01,Barisal,Jute Bag,Textile,139,31694,7377
+2024-05-01,Rangpur,Jute Bag,Textile,166,40915,6703
+2024-05-01,Mymensingh,Jute Bag,Textile,153,36240,5147
+2024-05-01,Dhaka,Leather Shoes,Leather,149,226117,38254
+2024-05-01,Chattogram,Leather Shoes,Leather,141,218718,59271
+2024-05-01,Khulna,Leather Shoes,Leather,139,206269,55703
+2024-05-01,Rajshahi,Leather Shoes,Leather,159,230583,29991
+2024-05-01,Sylhet,Leather Shoes,Leather,127,195190,40871
+2024-05-01,Barisal,Leather Shoes,Leather,101,152060,20037
+2024-05-01,Rangpur,Leather Shoes,Leather,115,167709,40304
+2024-05-01,Mymensingh,Leather Shoes,Leather,117,174024,47758
+2024-05-01,Dhaka,Pharmaceuticals,Pharma,438,127650,28757
+2024-05-01,Chattogram,Pharmaceuticals,Pharma,390,114797,16117
+2024-05-01,Khulna,Pharmaceuticals,Pharma,384,106469,22010
+2024-05-01,Rajshahi,Pharmaceuticals,Pharma,337,101932,26292
+2024-05-01,Sylhet,Pharmaceuticals,Pharma,347,102082,26538
+2024-05-01,Barisal,Pharmaceuticals,Pharma,399,126185,25130
+2024-05-01,Rangpur,Pharmaceuticals,Pharma,367,105705,17661
+2024-05-01,Mymensingh,Pharmaceuticals,Pharma,414,118296,22388
+2024-06-01,Dhaka,Rice,Grocery,1143,69347,17559
+2024-06-01,Chattogram,Rice,Grocery,545,31277,6462
+2024-06-01,Khulna,Rice,Grocery,882,55682,12363
+2024-06-01,Rajshahi,Rice,Grocery,753,46224,11932
+2024-06-01,Sylhet,Rice,Grocery,1003,63516,16076
+2024-06-01,Barisal,Rice,Grocery,983,61088,15312
+2024-06-01,Rangpur,Rice,Grocery,1269,80591,17032
+2024-06-01,Mymensingh,Rice,Grocery,864,53085,13725
+2024-06-01,Dhaka,Tea,Grocery,551,83256,13347
+2024-06-01,Chattogram,Tea,Grocery,515,79161,19571
+2024-06-01,Khulna,Tea,Grocery,564,90007,9104
+2024-06-01,Rajshahi,Tea,Grocery,617,85657,23693
+2024-06-01,Sylhet,Tea,Grocery,753,117164,25087
+2024-06-01,Barisal,Tea,Grocery,663,100512,11986
+2024-06-01,Rangpur,Tea,Grocery,579,93700,25611
+2024-06-01,Mymensingh,Tea,Grocery,644,89637,24001
+2024-06-01,Dhaka,Mobile Phone,Electronics,177,2144612,330642
+2024-06-01,Chattogram,Mobile Phone,Electronics,143,1730984,354489
+2024-06-01,Khulna,Mobile Phone,Electronics,142,1574224,170383
+2024-06-01,Rajshahi,Mobile Phone,Electronics,130,1518987,158621
+2024-06-01,Sylhet,Mobile Phone,Electronics,148,1770161,394733
+2024-06-01,Barisal,Mobile Phone,Electronics,99,1163854,325276
+2024-06-01,Rangpur,Mobile Phone,Electronics,103,1100113,142412
+2024-06-01,Mymensingh,Mobile Phone,Electronics,134,1687379,235791
+2024-06-01,Dhaka,Laptop,Electronics,61,3260375,710148
+2024-06-01,Chattogram,Laptop,Electronics,36,1866451,503663
+2024-06-01,Khulna,Laptop,Electronics,45,2342577,401908
+2024-06-01,Rajshahi,Laptop,Electronics,41,2231709,315545
+2024-06-01,Sylhet,Laptop,Electronics,31,1828080,467228
+2024-06-01,Barisal,Laptop,Electronics,39,2141897,285717
+2024-06-01,Rangpur,Laptop,Electronics,39,2193986,523849
+2024-06-01,Mymensingh,Laptop,Electronics,39,2210155,470143
+2024-06-01,Dhaka,Textile,Textile,287,237739,57860
+2024-06-01,Chattogram,Textile,Textile,246,196310,24054
+2024-06-01,Khulna,Textile,Textile,258,224985,30619
+2024-06-01,Rajshahi,Textile,Textile,333,266209,54507
+2024-06-01,Sylhet,Textile,Textile,309,239133,37272
+2024-06-01,Barisal,Textile,Textile,271,216524,24475
+2024-06-01,Rangpur,Textile,Textile,265,186306,38752
+2024-06-01,Mymensingh,Textile,Textile,315,238220,60703
+2024-06-01,Dhaka,Jute Bag,Textile,193,48134,6910
+2024-06-01,Chattogram,Jute Bag,Textile,281,70170,15889
+2024-06-01,Khulna,Jute Bag,Textile,298,74600,11843
+2024-06-01,Rajshahi,Jute Bag,Textile,195,48841,7966
+2024-06-01,Sylhet,Jute Bag,Textile,192,47325,9567
+2024-06-01,Barisal,Jute Bag,Textile,244,62901,8556
+2024-06-01,Rangpur,Jute Bag,Textile,255,66697,7048
+2024-06-01,Mymensingh,Jute Bag,Textile,266,67690,17381
+2024-06-01,Dhaka,Leather Shoes,Leather,207,320361,51610
+2024-06-01,Chattogram,Leather Shoes,Leather,205,322108,79597
+2024-06-01,Khulna,Leather Shoes,Leather,195,282420,55001
+2024-06-01,Rajshahi,Leather Shoes,Leather,149,225785,25031
+2024-06-01,Sylhet,Leather Shoes,Leather,144,210774,54152
+2024-06-01,Barisal,Leather Shoes,Leather,136,198601,48090
+2024-06-01,Rangpur,Leather Shoes,Leather,155,257403,51471
+2024-06-01,Mymensingh,Leather Shoes,Leather,138,214796,60001
+2024-06-01,Dhaka,Pharmaceuticals,Pharma,470,141846,19279
+2024-06-01,Chattogram,Pharmaceuticals,Pharma,440,133396,14075
+2024-06-01,Khulna,Pharmaceuticals,Pharma,454,124836,31994
+2024-06-01,Rajshahi,Pharmaceuticals,Pharma,521,163123,28805
+2024-06-01,Sylhet,Pharmaceuticals,Pharma,399,110935,30815
+2024-06-01,Barisal,Pharmaceuticals,Pharma,380,125409,28912
+2024-06-01,Rangpur,Pharmaceuticals,Pharma,529,158394,41519
+2024-06-01,Mymensingh,Pharmaceuticals,Pharma,376,109569,22639
+2024-07-01,Dhaka,Rice,Grocery,1147,73568,17064
+2024-07-01,Chattogram,Rice,Grocery,786,45543,12006
+2024-07-01,Khulna,Rice,Grocery,700,40589,11155
+2024-07-01,Rajshahi,Rice,Grocery,779,46058,8687
+2024-07-01,Sylhet,Rice,Grocery,798,46992,8465
+2024-07-01,Barisal,Rice,Grocery,548,33266,6877
+2024-07-01,Rangpur,Rice,Grocery,860,48711,13370
+2024-07-01,Mymensingh,Rice,Grocery,822,46247,7331
+2024-07-01,Dhaka,Tea,Grocery,424,64701,17764
+2024-07-01,Chattogram,Tea,Grocery,365,54004,6114
+2024-07-01,Khulna,Tea,Grocery,454,63731,10239
+2024-07-01,Rajshahi,Tea,Grocery,436,69434,10051
+2024-07-01,Sylhet,Tea,Grocery,849,132763,17268
+2024-07-01,Barisal,Tea,Grocery,495,78788,14609
+2024-07-01,Rangpur,Tea,Grocery,470,72015,14789
+2024-07-01,Mymensingh,Tea,Grocery,433,66183,7951
+2024-07-01,Dhaka,Mobile Phone,Electronics,148,1772694,346757
+2024-07-01,Chattogram,Mobile Phone,Electronics,118,1342725,359981
+2024-07-01,Khulna,Mobile Phone,Electronics,100,1080107,116093
+2024-07-01,Rajshahi,Mobile Phone,Electronics,101,1239423,317571
+2024-07-01,Sylhet,Mobile Phone,Electronics,111,1139109,214143
+2024-07-01,Barisal,Mobile Phone,Electronics,89,1089541,114832
+2024-07-01,Rangpur,Mobile Phone,Electronics,113,1285494,175256
+2024-07-01,Mymensingh,Mobile Phone,Electronics,103,1195785,215091
+2024-07-01,Dhaka,Laptop,Electronics,46,2557505,574601
+2024-07-01,Chattogram,Laptop,Electronics,29,1754771,370629
+2024-07-01,Khulna,Laptop,Electronics,30,1736678,183166
+2024-07-01,Rajshahi,Laptop,Electronics,30,1687061,374143
+2024-07-01,Sylhet,Laptop,Electronics,32,1659415,283586
+2024-07-01,Barisal,Laptop,Electronics,27,1507024,329152
+2024-07-01,Rangpur,Laptop,Electronics,29,1621218,416224
+2024-07-01,Mymensingh,Laptop,Electronics,31,1827349,425627
+2024-07-01,Dhaka,Textile,Textile,218,182806,29041
+2024-07-01,Chattogram,Textile,Textile,253,208167,49379
+2024-07-01,Khulna,Textile,Textile,216,184686,45656
+2024-07-01,Rajshahi,Textile,Textile,296,224620,22694
+2024-07-01,Sylhet,Textile,Textile,195,144767,24800
+2024-07-01,Barisal,Textile,Textile,201,173282,31323
+2024-07-01,Rangpur,Textile,Textile,207,154644,21790
+2024-07-01,Mymensingh,Textile,Textile,229,176786,38942
+2024-07-01,Dhaka,Jute Bag,Textile,160,44504,7492
+2024-07-01,Chattogram,Jute Bag,Textile,176,46477,8656
+2024-07-01,Khulna,Jute Bag,Textile,204,46804,9568
+2024-07-01,Rajshahi,Jute Bag,Textile,223,57771,13730
+2024-07-01,Sylhet,Jute Bag,Textile,187,48744,13258
+2024-07-01,Barisal,Jute Bag,Textile,169,43078,11496
+2024-07-01,Rangpur,Jute Bag,Textile,159,39192,7346
+2024-07-01,Mymensingh,Jute Bag,Textile,156,37080,5758
+2024-07-01,Dhaka,Leather Shoes,Leather,153,245473,38302
+2024-07-01,Chattogram,Leather Shoes,Leather,192,299132,44592
+2024-07-01,Khulna,Leather Shoes,Leather,110,163146,21634
+2024-07-01,Rajshahi,Leather Shoes,Leather,110,169546,32981
+2024-07-01,Sylhet,Leather Shoes,Leather,115,175258,35422
+2024-07-01,Barisal,Leather Shoes,Leather,145,216682,43128
+2024-07-01,Rangpur,Leather Shoes,Leather,126,184942,50165
+2024-07-01,Mymensingh,Leather Shoes,Leather,143,218618,56656
+2024-07-01,Dhaka,Pharmaceuticals,Pharma,343,99489,20890
+2024-07-01,Chattogram,Pharmaceuticals,Pharma,426,125877,32980
+2024-07-01,Khulna,Pharmaceuticals,Pharma,319,92384,22217
+2024-07-01,Rajshahi,Pharmaceuticals,Pharma,411,119844,21125
+2024-07-01,Sylhet,Pharmaceuticals,Pharma,344,104639,22214
+2024-07-01,Barisal,Pharmaceuticals,Pharma,475,133680,17410
+2024-07-01,Rangpur,Pharmaceuticals,Pharma,403,123401,17154
+2024-07-01,Mymensingh,Pharmaceuticals,Pharma,430,139470,27671
+2024-08-01,Dhaka,Rice,Grocery,909,50804,10516
+2024-08-01,Chattogram,Rice,Grocery,778,46675,5813
+2024-08-01,Khulna,Rice,Grocery,677,43949,7782
+2024-08-01,Rajshahi,Rice,Grocery,837,52992,14754
+2024-08-01,Sylhet,Rice,Grocery,801,51973,7762
+2024-08-01,Barisal,Rice,Grocery,650,37612,6164
+2024-08-01,Rangpur,Rice,Grocery,903,52094,5843
+2024-08-01,Mymensingh,Rice,Grocery,694,43100,8499
+2024-08-01,Dhaka,Tea,Grocery,467,72969,14296
+2024-08-01,Chattogram,Tea,Grocery,386,54329,11979
+2024-08-01,Khulna,Tea,Grocery,540,82697,15194
+2024-08-01,Rajshahi,Tea,Grocery,455,65926,17956
+2024-08-01,Sylhet,Tea,Grocery,766,109610,14925
+2024-08-01,Barisal,Tea,Grocery,400,60243,10908
+2024-08-01,Rangpur,Tea,Grocery,410,65300,14345
+2024-08-01,Mymensingh,Tea,Grocery,421,58706,7481
+2024-08-01,Dhaka,Mobile Phone,Electronics,171,2066540,400438
+2024-08-01,Chattogram,Mobile Phone,Electronics,109,1322737,312098
+2024-08-01,Khulna,Mobile Phone,Electronics,101,1202760,289582
+2024-08-01,Rajshahi,Mobile Phone,Electronics,87,997555,164421
+2024-08-01,Sylhet,Mobile Phone,Electronics,77,947469,162449
+2024-08-01,Barisal,Mobile Phone,Electronics,125,1415141,272870
+2024-08-01,Rangpur,Mobile Phone,Electronics,99,1237806,344838
+2024-08-01,Mymensingh,Mobile Phone,Electronics,95,1166446,312032
+2024-08-01,Dhaka,Laptop,Electronics,48,2626946,442672
+2024-08-01,Chattogram,Laptop,Electronics,32,1812764,280692
+2024-08-01,Khulna,Laptop,Electronics,29,1534729,201409
+2024-08-01,Rajshahi,Laptop,Electronics,26,1523884,419997
+2024-08-01,Sylhet,Laptop,Electronics,33,1858078,230131
+2024-08-01,Barisal,Laptop,Electronics,38,2058635,489267
+2024-08-01,Rangpur,Laptop,Electronics,30,1541773,264813
+2024-08-01,Mymensingh,Laptop,Electronics,28,1463591,164318
+2024-08-01,Dhaka,Textile,Textile,226,185588,50822
+2024-08-01,Chattogram,Textile,Textile,176,136248,26037
+2024-08-01,Khulna,Textile,Textile,199,158053,34036
+2024-08-01,Rajshahi,Textile,Textile,311,232845,50535
+2024-08-01,Sylhet,Textile,Textile,219,188258,20796
+2024-08-01,Barisal,Textile,Textile,209,163764,19954
+2024-08-01,Rangpur,Textile,Textile,208,163883,36806
+2024-08-01,Mymensingh,Textile,Textile,225,173441,48460
+2024-08-01,Dhaka,Jute Bag,Textile,184,48738,7560
+2024-08-01,Chattogram,Jute Bag,Textile,185,51542,9107
+2024-08-01,Khulna,Jute Bag,Textile,204,50426,8380
+2024-08-01,Rajshahi,Jute Bag,Textile,200,49208,11418
+2024-08-01,Sylhet,Jute Bag,Textile,162,35253,3647
+2024-08-01,Barisal,Jute Bag,Textile,193,46328,5776
+2024-08-01,Rangpur,Jute Bag,Textile,143,36077,3686
+2024-08-01,Mymensingh,Jute Bag,Textile,154,38440,7635
+2024-08-01,Dhaka,Leather Shoes,Leather,171,254466,29939
+2024-08-01,Chattogram,Leather Shoes,Leather,139,208082,32968
+2024-08-01,Khulna,Leather Shoes,Leather,122,198662,33307
+2024-08-01,Rajshahi,Leather Shoes,Leather,111,147549,35604
+2024-08-01,Sylhet,Leather Shoes,Leather,114,179891,40271
+2024-08-01,Barisal,Leather Shoes,Leather,101,148419,37306
+2024-08-01,Rangpur,Leather Shoes,Leather,157,228367,49940
+2024-08-01,Mymensingh,Leather Shoes,Leather,129,201235,42361
+2024-08-01,Dhaka,Pharmaceuticals,Pharma,376,108550,13789
+2024-08-01,Chattogram,Pharmaceuticals,Pharma,378,123164,27396
+2024-08-01,Khulna,Pharmaceuticals,Pharma,358,108391,12229
+2024-08-01,Rajshahi,Pharmaceuticals,Pharma,338,107984,16562
+2024-08-01,Sylhet,Pharmaceuticals,Pharma,429,124472,27265
+2024-08-01,Barisal,Pharmaceuticals,Pharma,354,103884,12228
+2024-08-01,Rangpur,Pharmaceuticals,Pharma,428,133015,19647
+2024-08-01,Mymensingh,Pharmaceuticals,Pharma,402,128506,21685
+2024-09-01,Dhaka,Rice,Grocery,937,55514,11696
+2024-09-01,Chattogram,Rice,Grocery,807,51384,10043
+2024-09-01,Khulna,Rice,Grocery,692,43446,12008
+2024-09-01,Rajshahi,Rice,Grocery,881,57615,13519
+2024-09-01,Sylhet,Rice,Grocery,798,50447,6207
+2024-09-01,Barisal,Rice,Grocery,800,47495,6669
+2024-09-01,Rangpur,Rice,Grocery,787,42577,7625
+2024-09-01,Mymensingh,Rice,Grocery,802,48475,6947
+2024-09-01,Dhaka,Tea,Grocery,438,64790,16822
+2024-09-01,Chattogram,Tea,Grocery,377,59131,14597
+2024-09-01,Khulna,Tea,Grocery,440,66932,15789
+2024-09-01,Rajshahi,Tea,Grocery,515,76709,17729
+2024-09-01,Sylhet,Tea,Grocery,777,123388,16279
+2024-09-01,Barisal,Tea,Grocery,467,70156,18853
+2024-09-01,Rangpur,Tea,Grocery,471,68349,16895
+2024-09-01,Mymensingh,Tea,Grocery,451,62603,15733
+2024-09-01,Dhaka,Mobile Phone,Electronics,155,2018305,416300
+2024-09-01,Chattogram,Mobile Phone,Electronics,92,1108329,223554
+2024-09-01,Khulna,Mobile Phone,Electronics,109,1332927,285956
+2024-09-01,Rajshahi,Mobile Phone,Electronics,92,1130390,206952
+2024-09-01,Sylhet,Mobile Phone,Electronics,97,1114499,271951
+2024-09-01,Barisal,Mobile Phone,Electronics,103,1149448,266617
+2024-09-01,Rangpur,Mobile Phone,Electronics,85,1042674,170966
+2024-09-01,Mymensingh,Mobile Phone,Electronics,103,1325907,133838
+2024-09-01,Dhaka,Laptop,Electronics,43,2441659,665237
+2024-09-01,Chattogram,Laptop,Electronics,24,1246983,158117
+2024-09-01,Khulna,Laptop,Electronics,32,1727190,482473
+2024-09-01,Rajshahi,Laptop,Electronics,27,1329511,305751
+2024-09-01,Sylhet,Laptop,Electronics,30,1726938,294399
+2024-09-01,Barisal,Laptop,Electronics,36,1905660,191669
+2024-09-01,Rangpur,Laptop,Electronics,24,1403330,340946
+2024-09-01,Mymensingh,Laptop,Electronics,30,1581049,294984
+2024-09-01,Dhaka,Textile,Textile,209,168742,34490
+2024-09-01,Chattogram,Textile,Textile,275,240752,50227
+2024-09-01,Khulna,Textile,Textile,252,207572,30838
+2024-09-01,Rajshahi,Textile,Textile,292,248928,28345
+2024-09-01,Sylhet,Textile,Textile,220,172011,41503
+2024-09-01,Barisal,Textile,Textile,250,206820,39938
+2024-09-01,Rangpur,Textile,Textile,194,153697,24449
+2024-09-01,Mymensingh,Textile,Textile,202,160507,22424
+2024-09-01,Dhaka,Jute Bag,Textile,206,53124,14858
+2024-09-01,Chattogram,Jute Bag,Textile,178,45783,8049
+2024-09-01,Khulna,Jute Bag,Textile,280,72037,8738
+2024-09-01,Rajshahi,Jute Bag,Textile,199,48993,8284
+2024-09-01,Sylhet,Jute Bag,Textile,214,57628,7676
+2024-09-01,Barisal,Jute Bag,Textile,145,34121,3572
+2024-09-01,Rangpur,Jute Bag,Textile,177,40337,6202
+2024-09-01,Mymensingh,Jute Bag,Textile,196,48522,12205
+2024-09-01,Dhaka,Leather Shoes,Leather,159,232147,42360
+2024-09-01,Chattogram,Leather Shoes,Leather,140,209457,23984
+2024-09-01,Khulna,Leather Shoes,Leather,124,202481,36169
+2024-09-01,Rajshahi,Leather Shoes,Leather,138,215053,27656
+2024-09-01,Sylhet,Leather Shoes,Leather,110,167489,39401
+2024-09-01,Barisal,Leather Shoes,Leather,130,196184,22053
+2024-09-01,Rangpur,Leather Shoes,Leather,123,182621,26864
+2024-09-01,Mymensingh,Leather Shoes,Leather,130,192844,27946
+2024-09-01,Dhaka,Pharmaceuticals,Pharma,416,119788,21676
+2024-09-01,Chattogram,Pharmaceuticals,Pharma,351,105226,11709
+2024-09-01,Khulna,Pharmaceuticals,Pharma,265,83014,13491
+2024-09-01,Rajshahi,Pharmaceuticals,Pharma,386,116305,23357
+2024-09-01,Sylhet,Pharmaceuticals,Pharma,304,88787,20558
+2024-09-01,Barisal,Pharmaceuticals,Pharma,325,100264,20229
+2024-09-01,Rangpur,Pharmaceuticals,Pharma,395,118288,24785
+2024-09-01,Mymensingh,Pharmaceuticals,Pharma,338,99801,12697
+2024-10-01,Dhaka,Rice,Grocery,889,51179,12953
+2024-10-01,Chattogram,Rice,Grocery,841,57179,6899
+2024-10-01,Khulna,Rice,Grocery,788,48918,5487
+2024-10-01,Rajshahi,Rice,Grocery,784,51300,5884
+2024-10-01,Sylhet,Rice,Grocery,653,33457,4344
+2024-10-01,Barisal,Rice,Grocery,709,46815,8151
+2024-10-01,Rangpur,Rice,Grocery,966,63922,7108
+2024-10-01,Mymensingh,Rice,Grocery,875,52649,9617
+2024-10-01,Dhaka,Tea,Grocery,415,59762,7747
+2024-10-01,Chattogram,Tea,Grocery,512,73849,14289
+2024-10-01,Khulna,Tea,Grocery,467,69166,17867
+2024-10-01,Rajshahi,Tea,Grocery,430,66149,11987
+2024-10-01,Sylhet,Tea,Grocery,796,118935,23426
+2024-10-01,Barisal,Tea,Grocery,397,59533,12991
+2024-10-01,Rangpur,Tea,Grocery,426,67569,16190
+2024-10-01,Mymensingh,Tea,Grocery,351,53178,12907
+2024-10-01,Dhaka,Mobile Phone,Electronics,183,2314589,563890
+2024-10-01,Chattogram,Mobile Phone,Electronics,131,1556922,305071
+2024-10-01,Khulna,Mobile Phone,Electronics,105,1206679,292966
+2024-10-01,Rajshahi,Mobile Phone,Electronics,110,1291768,339871
+2024-10-01,Sylhet,Mobile Phone,Electronics,95,1116992,148739
+2024-10-01,Barisal,Mobile Phone,Electronics,103,1283023,163429
+2024-10-01,Rangpur,Mobile Phone,Electronics,124,1408575,162019
+2024-10-01,Mymensingh,Mobile Phone,Electronics,102,1238763,236525
+2024-10-01,Dhaka,Laptop,Electronics,47,2643469,732610
+2024-10-01,Chattogram,Laptop,Electronics,34,2003923,260253
+2024-10-01,Khulna,Laptop,Electronics,29,1673611,216233
+2024-10-01,Rajshahi,Laptop,Electronics,30,1627979,317345
+2024-10-01,Sylhet,Laptop,Electronics,32,1788670,204432
+2024-10-01,Barisal,Laptop,Electronics,27,1529285,389160
+2024-10-01,Rangpur,Laptop,Electronics,30,1758701,400708
+2024-10-01,Mymensingh,Laptop,Electronics,28,1389443,344435
+2024-10-01,Dhaka,Textile,Textile,167,129539,24477
+2024-10-01,Chattogram,Textile,Textile,211,177178,23259
+2024-10-01,Khulna,Textile,Textile,247,203001,23977
+2024-10-01,Rajshahi,Textile,Textile,272,213131,34661
+2024-10-01,Sylhet,Textile,Textile,268,210944,45818
+2024-10-01,Barisal,Textile,Textile,184,156354,39316
+2024-10-01,Rangpur,Textile,Textile,235,187772,40210
+2024-10-01,Mymensingh,Textile,Textile,235,180573,28624
+2024-10-01,Dhaka,Jute Bag,Textile,165,41664,5477
+2024-10-01,Chattogram,Jute Bag,Textile,166,42587,10675
+2024-10-01,Khulna,Jute Bag,Textile,270,62957,14161
+2024-10-01,Rajshahi,Jute Bag,Textile,134,33710,4661
+2024-10-01,Sylhet,Jute Bag,Textile,185,46665,11984
+2024-10-01,Barisal,Jute Bag,Textile,190,49085,10783
+2024-10-01,Rangpur,Jute Bag,Textile,183,45198,9976
+2024-10-01,Mymensingh,Jute Bag,Textile,154,38789,7000
+2024-10-01,Dhaka,Leather Shoes,Leather,169,251974,49990
+2024-10-01,Chattogram,Leather Shoes,Leather,167,249705,29947
+2024-10-01,Khulna,Leather Shoes,Leather,116,173212,40390
+2024-10-01,Rajshahi,Leather Shoes,Leather,121,185326,47165
+2024-10-01,Sylhet,Leather Shoes,Leather,132,195430,46065
+2024-10-01,Barisal,Leather Shoes,Leather,138,201548,30368
+2024-10-01,Rangpur,Leather Shoes,Leather,130,212922,24991
+2024-10-01,Mymensingh,Leather Shoes,Leather,96,141866,29466
+2024-10-01,Dhaka,Pharmaceuticals,Pharma,327,92862,21708
+2024-10-01,Chattogram,Pharmaceuticals,Pharma,394,123513,25540
+2024-10-01,Khulna,Pharmaceuticals,Pharma,370,110063,26747
+2024-10-01,Rajshahi,Pharmaceuticals,Pharma,378,110751,30919
+2024-10-01,Sylhet,Pharmaceuticals,Pharma,378,119987,13373
+2024-10-01,Barisal,Pharmaceuticals,Pharma,390,123806,14941
+2024-10-01,Rangpur,Pharmaceuticals,Pharma,418,128541,33191
+2024-10-01,Mymensingh,Pharmaceuticals,Pharma,404,137486,24400
+2024-11-01,Dhaka,Rice,Grocery,1033,56306,13473
+2024-11-01,Chattogram,Rice,Grocery,954,57898,10410
+2024-11-01,Khulna,Rice,Grocery,1029,65799,13587
+2024-11-01,Rajshahi,Rice,Grocery,757,47197,9072
+2024-11-01,Sylhet,Rice,Grocery,837,48102,9032
+2024-11-01,Barisal,Rice,Grocery,906,54749,11394
+2024-11-01,Rangpur,Rice,Grocery,1040,67688,14494
+2024-11-01,Mymensingh,Rice,Grocery,851,50589,8353
+2024-11-01,Dhaka,Tea,Grocery,479,71716,8979
+2024-11-01,Chattogram,Tea,Grocery,503,67649,9152
+2024-11-01,Khulna,Tea,Grocery,424,66016,9061
+2024-11-01,Rajshahi,Tea,Grocery,504,75625,7666
+2024-11-01,Sylhet,Tea,Grocery,797,115053,28126
+2024-11-01,Barisal,Tea,Grocery,547,93253,14251
+2024-11-01,Rangpur,Tea,Grocery,507,78602,9092
+2024-11-01,Mymensingh,Tea,Grocery,462,70230,11387
+2024-11-01,Dhaka,Mobile Phone,Electronics,194,2330480,440084
+2024-11-01,Chattogram,Mobile Phone,Electronics,131,1520682,260072
+2024-11-01,Khulna,Mobile Phone,Electronics,90,994456,261909
+2024-11-01,Rajshahi,Mobile Phone,Electronics,125,1614849,251411
+2024-11-01,Sylhet,Mobile Phone,Electronics,108,1305512,191086
+2024-11-01,Barisal,Mobile Phone,Electronics,116,1349211,301664
+2024-11-01,Rangpur,Mobile Phone,Electronics,111,1272646,231777
+2024-11-01,Mymensingh,Mobile Phone,Electronics,102,1205218,211408
+2024-11-01,Dhaka,Laptop,Electronics,54,2981412,341170
+2024-11-01,Chattogram,Laptop,Electronics,36,1963337,432607
+2024-11-01,Khulna,Laptop,Electronics,29,1707521,353215
+2024-11-01,Rajshahi,Laptop,Electronics,35,1998047,514029
+2024-11-01,Sylhet,Laptop,Electronics,31,1735818,455550
+2024-11-01,Barisal,Laptop,Electronics,34,1800362,226097
+2024-11-01,Rangpur,Laptop,Electronics,34,1850541,283331
+2024-11-01,Mymensingh,Laptop,Electronics,45,2414900,260502
+2024-11-01,Dhaka,Textile,Textile,263,199588,32287
+2024-11-01,Chattogram,Textile,Textile,285,242675,61204
+2024-11-01,Khulna,Textile,Textile,238,207300,45841
+2024-11-01,Rajshahi,Textile,Textile,298,225352,54539
+2024-11-01,Sylhet,Textile,Textile,301,237789,58980
+2024-11-01,Barisal,Textile,Textile,202,155999,31947
+2024-11-01,Rangpur,Textile,Textile,299,219316,49785
+2024-11-01,Mymensingh,Textile,Textile,228,195916,25475
+2024-11-01,Dhaka,Jute Bag,Textile,174,43032,11197
+2024-11-01,Chattogram,Jute Bag,Textile,177,43298,4528
+2024-11-01,Khulna,Jute Bag,Textile,326,87187,14064
+2024-11-01,Rajshahi,Jute Bag,Textile,197,47492,7409
+2024-11-01,Sylhet,Jute Bag,Textile,224,60523,10024
+2024-11-01,Barisal,Jute Bag,Textile,246,60079,7527
+2024-11-01,Rangpur,Jute Bag,Textile,189,47215,9017
+2024-11-01,Mymensingh,Jute Bag,Textile,198,50512,5405
+2024-11-01,Dhaka,Leather Shoes,Leather,170,250282,32237
+2024-11-01,Chattogram,Leather Shoes,Leather,146,215112,56362
+2024-11-01,Khulna,Leather Shoes,Leather,155,228619,47673
+2024-11-01,Rajshahi,Leather Shoes,Leather,117,162457,26199
+2024-11-01,Sylhet,Leather Shoes,Leather,123,185818,37101
+2024-11-01,Barisal,Leather Shoes,Leather,170,258193,64562
+2024-11-01,Rangpur,Leather Shoes,Leather,112,163441,23973
+2024-11-01,Mymensingh,Leather Shoes,Leather,121,173649,47572
+2024-11-01,Dhaka,Pharmaceuticals,Pharma,328,102079,20873
+2024-11-01,Chattogram,Pharmaceuticals,Pharma,422,119585,25438
+2024-11-01,Khulna,Pharmaceuticals,Pharma,300,88712,24741
+2024-11-01,Rajshahi,Pharmaceuticals,Pharma,446,139817,28311
+2024-11-01,Sylhet,Pharmaceuticals,Pharma,367,112834,19308
+2024-11-01,Barisal,Pharmaceuticals,Pharma,429,125046,24727
+2024-11-01,Rangpur,Pharmaceuticals,Pharma,444,136314,26718
+2024-11-01,Mymensingh,Pharmaceuticals,Pharma,412,125331,30450
+2024-12-01,Dhaka,Rice,Grocery,1204,70904,19138
+2024-12-01,Chattogram,Rice,Grocery,849,47953,13262
+2024-12-01,Khulna,Rice,Grocery,979,58589,12067
+2024-12-01,Rajshahi,Rice,Grocery,712,40919,5588
+2024-12-01,Sylhet,Rice,Grocery,800,51298,9850
+2024-12-01,Barisal,Rice,Grocery,1143,67655,17306
+2024-12-01,Rangpur,Rice,Grocery,1028,62560,15574
+2024-12-01,Mymensingh,Rice,Grocery,905,58350,15876
+2024-12-01,Dhaka,Tea,Grocery,505,75177,19073
+2024-12-01,Chattogram,Tea,Grocery,589,87446,22802
+2024-12-01,Khulna,Tea,Grocery,554,70882,15082
+2024-12-01,Rajshahi,Tea,Grocery,639,94693,21787
+2024-12-01,Sylhet,Tea,Grocery,751,114942,17688
+2024-12-01,Barisal,Tea,Grocery,588,85855,12893
+2024-12-01,Rangpur,Tea,Grocery,576,88616,13561
+2024-12-01,Mymensingh,Tea,Grocery,549,85296,10722
+2024-12-01,Dhaka,Mobile Phone,Electronics,189,2353536,514335
+2024-12-01,Chattogram,Mobile Phone,Electronics,147,1803659,379577
+2024-12-01,Khulna,Mobile Phone,Electronics,114,1307679,149045
+2024-12-01,Rajshahi,Mobile Phone,Electronics,92,1013882,113434
+2024-12-01,Sylhet,Mobile Phone,Electronics,104,1228783,301644
+2024-12-01,Barisal,Mobile Phone,Electronics,115,1421993,218875
+2024-12-01,Rangpur,Mobile Phone,Electronics,115,1323620,321656
+2024-12-01,Mymensingh,Mobile Phone,Electronics,112,1349544,152663
+2024-12-01,Dhaka,Laptop,Electronics,44,2327710,330137
+2024-12-01,Chattogram,Laptop,Electronics,38,2024174,540982
+2024-12-01,Khulna,Laptop,Electronics,37,2015278,318150
+2024-12-01,Rajshahi,Laptop,Electronics,28,1529796,329343
+2024-12-01,Sylhet,Laptop,Electronics,34,1895934,311703
+2024-12-01,Barisal,Laptop,Electronics,30,1677640,436117
+2024-12-01,Rangpur,Laptop,Electronics,21,1165617,239482
+2024-12-01,Mymensingh,Laptop,Electronics,31,1721120,383587
+2024-12-01,Dhaka,Textile,Textile,283,215379,53426
+2024-12-01,Chattogram,Textile,Textile,266,227373,44026
+2024-12-01,Khulna,Textile,Textile,270,210503,31334
+2024-12-01,Rajshahi,Textile,Textile,262,209305,25972
+2024-12-01,Sylhet,Textile,Textile,242,195074,45794
+2024-12-01,Barisal,Textile,Textile,239,191347,28646
+2024-12-01,Rangpur,Textile,Textile,248,199939,50200
+2024-12-01,Mymensingh,Textile,Textile,232,196045,23200
+2024-12-01,Dhaka,Jute Bag,Textile,168,40279,10137
+2024-12-01,Chattogram,Jute Bag,Textile,226,54624,14231
+2024-12-01,Khulna,Jute Bag,Textile,310,76967,12924
+2024-12-01,Rajshahi,Jute Bag,Textile,199,54679,9283
+2024-12-01,Sylhet,Jute Bag,Textile,235,61470,6195
+2024-12-01,Barisal,Jute Bag,Textile,213,51076,11234
+2024-12-01,Rangpur,Jute Bag,Textile,203,51250,7874
+2024-12-01,Mymensingh,Jute Bag,Textile,206,50766,10962
+2024-12-01,Dhaka,Leather Shoes,Leather,169,247793,67455
+2024-12-01,Chattogram,Leather Shoes,Leather,123,184655,33678
+2024-12-01,Khulna,Leather Shoes,Leather,134,188731,31436
+2024-12-01,Rajshahi,Leather Shoes,Leather,165,243538,61630
+2024-12-01,Sylhet,Leather Shoes,Leather,154,217846,40303
+2024-12-01,Barisal,Leather Shoes,Leather,139,212306,47133
+2024-12-01,Rangpur,Leather Shoes,Leather,116,181115,22564
+2024-12-01,Mymensingh,Leather Shoes,Leather,165,257524,40383
+2024-12-01,Dhaka,Pharmaceuticals,Pharma,369,119792,27357
+2024-12-01,Chattogram,Pharmaceuticals,Pharma,441,131319,19925
+2024-12-01,Khulna,Pharmaceuticals,Pharma,403,119915,14398
+2024-12-01,Rajshahi,Pharmaceuticals,Pharma,341,102908,25766
+2024-12-01,Sylhet,Pharmaceuticals,Pharma,419,119450,22542
+2024-12-01,Barisal,Pharmaceuticals,Pharma,471,124274,25740
+2024-12-01,Rangpur,Pharmaceuticals,Pharma,430,127304,34808
+2024-12-01,Mymensingh,Pharmaceuticals,Pharma,535,162235,25330
